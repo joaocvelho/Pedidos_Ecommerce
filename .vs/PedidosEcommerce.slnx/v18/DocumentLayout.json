@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\controllers\\historicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\controllers\\historicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\services\\pedidosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\services\\pedidosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\services\\historicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\services\\historicoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|c:\\users\\joao_\\onedrive\\\u00E1rea de trabalho\\projetos c# .net\\pedidosecommerce\\pedidosecommerce\\datacontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B312AA2F-0AE6-25FC-3E14-3E5E9DF58301}|PedidosEcommerce\\PedidosEcommerce.csproj|solutionrelative:pedidosecommerce\\datacontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HistoricoController.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\HistoricoController.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Controllers\\HistoricoController.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\HistoricoController.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Controllers\\HistoricoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:23:28.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:22:59.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA1wEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:22:36.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Services\\ProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:19:51.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PedidosService.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\PedidosService.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Services\\PedidosService.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\PedidosService.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Services\\PedidosService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:06:33.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HistoricoService.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\HistoricoService.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Services\\HistoricoService.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\HistoricoService.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Services\\HistoricoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:05:17.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Program.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Program.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Program.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:52:29.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwCYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:47:03.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\Services\\ClienteService.cs",
+              "RelativeToolTip": "PedidosEcommerce\\Services\\ClienteService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:11:32.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\DataContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PedidosEcommerce\\DataContext\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\joao_\\OneDrive\\\u00C1rea de Trabalho\\Projetos C# .NET\\PedidosEcommerce\\PedidosEcommerce\\DataContext\\AppDbContext.cs",
+              "RelativeToolTip": "PedidosEcommerce\\DataContext\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T10:38:59.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
